@@ -18,6 +18,7 @@ export default function Index() {
     }
   }
 
+
   return (
     <View style={styles.container}>
       <TextInput
@@ -42,6 +43,8 @@ export default function Index() {
     </View>
   );
 }
+
+
 
 const styles = StyleSheet.create({
   container: {
